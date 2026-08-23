@@ -1,0 +1,25 @@
+# Dependencies and generated output
+WEB/node_modules/
+WEB/dist/
+WEB/dist-ssr/
+WEB/coverage/
+WEB/*.tsbuildinfo
+
+# Local configuration
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs and editor files
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private process material
+Z-DOCUMENTS/ChatDumps/
+Z-DOCUMENTS/PUBLISHER-MARKET-ANALYSIS.md
+Z-DOCUMENTS/PUBLISHER-PACKET.md
+1-PROSPECTS/THE-GAME/DESIGN.md

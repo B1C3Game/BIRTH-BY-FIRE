@@ -1,0 +1,35 @@
+:root {
+  --paper: #f1eee4;
+  --paper-deep: #e4dfd1;
+  --ink: #171915;
+  --body: #34352f;
+  --muted: #6d6e66;
+  --line: #cbc6b8;
+  --line-strong: #8f8a7d;
+  --signal: #71231f;
+  --deep-green: #1f3028;
+  --focus: #d09a26;
+  --display: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+  --document: 'Bookman Old Style', 'URW Bookman', Georgia, serif;
+  --sans: 'Aptos Narrow', 'Arial Narrow', 'Franklin Gothic Medium', sans-serif;
+  --mono: 'Cascadia Mono', 'Courier New', monospace;
+  background: var(--paper);
+  color: var(--body);
+  font-family: var(--display);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+html { background-color: var(--paper-deep); scroll-behavior: smooth; }
+body {
+  background-color: var(--paper);
+  background-image: repeating-linear-gradient(0deg, rgba(40,36,27,0.018) 0, rgba(40,36,27,0.018) 1px, transparent 1px, transparent 5px);
+  margin: 0;
+  min-width: 320px;
+  min-height: 100svh;
+}
+button, input, textarea, select { font: inherit; }
+button { letter-spacing: 0; }
+::selection { background: #d6bd7d; color: var(--ink); }
